@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Angular
+sql-chat-frontend/node_modules/
+sql-chat-frontend/dist/
+sql-chat-frontend/.angular/
+
+# OS
+Thumbs.db
+.DS_Store
